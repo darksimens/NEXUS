@@ -14,6 +14,7 @@ build/
 *.exe
 *.test
 coverage.out
+/backend/data/
 
 # macOS
 .DS_Store
